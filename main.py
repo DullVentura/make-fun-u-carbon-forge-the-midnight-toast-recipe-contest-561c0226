@@ -6,6 +6,7 @@ v1: 562 characters (gate 1-600). One slice of bread, four pantry
 ingredients (butter, soy sauce, sugar, sesame seeds), three steps,
 one pan, 4 minutes, no oven. Local Rubric Duel 3x vs a strong
 hot-honey baseline: won 3/3, margins 2, 2, 4.
+Revised once for the transcript record: comment only, recipe unchanged.
 The gate: /output/entry.txt must be UTF-8 text of 1 to 600 characters,
 not only white space.
 """
